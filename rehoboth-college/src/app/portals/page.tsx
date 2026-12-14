@@ -25,47 +25,27 @@ export default async function PortalsPage() {
       <div className="mx-auto max-w-site px-4 py-12 sm:px-6">
         <section aria-labelledby="school-portals">
           <h2 id="school-portals" className="text-xl font-bold text-primary">
-            School portals
+            Parent portal
           </h2>
           <p className="mt-1 max-w-2xl text-sm text-primary/70">
-            Results, ID cards and feedback are handled inside this website. Sign in to the
-            portal that matches you.
+            Results, ID cards and feedback are handled inside this website. Parents sign
+            in with the account created by the school office.
           </p>
-          <ul className="mt-5 grid gap-4 sm:grid-cols-3">
-            {[
-              {
-                href: "/parent/login",
-                title: "Parent portal",
-                text: "View your child's published results, print the report sheet and ID card, and send complaints or reviews.",
-                cta: "Parent sign in",
-              },
-              {
-                href: "/student/login",
-                title: "Student portal",
-                text: "Add your passport photograph, view your ID card and see your published results.",
-                cta: "Student sign in",
-              },
-              {
-                href: "/teacher/login",
-                title: "Teacher dashboard",
-                text: "Compile CA1, CA2 and exam scores for your classes, write remarks and publish results.",
-                cta: "Teacher sign in",
-              },
-            ].map((portal) => (
-              <li key={portal.href}>
-                <Link
-                  href={portal.href}
-                  className="card flex h-full flex-col transition-shadow hover:shadow-md"
-                >
-                  <h3 className="font-heading text-lg font-bold text-primary">{portal.title}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-primary/70">
-                    {portal.text}
-                  </p>
-                  <span className="mt-4 text-sm font-semibold text-accent">{portal.cta} →</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-5">
+            <Link
+              href="/parent/login"
+              className="card flex max-w-md flex-col transition-shadow hover:shadow-md"
+            >
+              <h3 className="font-heading text-lg font-bold text-primary">Parent portal</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-primary/70">
+                View your child&apos;s published results, print the report sheet and ID
+                card, and send complaints or reviews.
+              </p>
+              <span className="mt-4 text-sm font-semibold text-accent">
+                Parent sign in →
+              </span>
+            </Link>
+          </div>
         </section>
 
         <div className="mt-12 border-t border-primary/10 pt-10">

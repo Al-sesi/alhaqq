@@ -62,11 +62,11 @@ placeholders. Fill them in only once the school has confirmed them.
 
 - Parent login (`/parent/login`): see each child's published results, print the
   report sheet, view the ID card and send complaints or reviews to the school.
-- Student login (`/student/login`): admission number plus PIN; take or upload a
-  passport photo and view the ID card and published results.
-- Teacher login (`/teacher/login`): class teachers see only their assigned
-  classes, enter CA and exam scores, print previews and publish results.
-- Portals hub at `/portals` links all three, alongside the existing external
+- Staff sign-in (`/admin/login`): administrators and class teachers sign in here.
+  Teachers see only their assigned classes, enter CA and exam scores, print
+  previews and publish results. The student sign-in (`/student/login`) remains
+  available for students but is not linked from the public website.
+- Portals hub at `/portals` links the parent portal and the existing external
   links.
 
 
@@ -248,9 +248,9 @@ server verifies the path before attaching it to the student record.
 | Role | Signs in at | Sees |
 | --- | --- | --- |
 | Admin | `/admin/login` | Everything: students, accounts, results, feedback, site content |
-| Teacher | `/teacher/login` | Only the classes assigned to them: results, report sheets, feedback |
+| Teacher | `/admin/login` | Only the classes assigned to them: results, report sheets, feedback |
 | Parent | `/parent/login` | Only their linked children: published results, ID card, feedback |
-| Student | `/student/login` | Their own photo, ID card and published results |
+| Student | `/student/login` | Their own photo, ID card and published results (page not linked publicly) |
 
 ### Setting up a class and its results
 

@@ -236,7 +236,6 @@ export async function saveSettings(formData: FormData): Promise<ActionState> {
           ss3: str(formData, "portal_ss3", 300),
         },
         externalProgrammes: str(formData, "portal_external", 300),
-        studentPortal: str(formData, "portal_student", 300),
         parentPortal: str(formData, "portal_parent", 300),
         cooperativeLogin: str(formData, "portal_cooperative", 300),
       },

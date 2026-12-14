@@ -39,12 +39,6 @@ export default async function ParentLoginPage() {
         </p>
 
         <div className="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-primary/70">
-          <Link href="/teacher/login" className="font-semibold hover:text-primary hover:underline">
-            Teacher sign in
-          </Link>
-          <Link href="/student/login" className="font-semibold hover:text-primary hover:underline">
-            Student sign in
-          </Link>
           <Link href="/portals" className="font-semibold hover:text-primary hover:underline">
             All portals
           </Link>

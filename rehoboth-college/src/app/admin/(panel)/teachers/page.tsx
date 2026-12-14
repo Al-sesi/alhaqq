@@ -37,8 +37,8 @@ export default async function AdminTeachersPage() {
         <div>
           <h1 className="text-2xl font-bold text-primary">Teachers</h1>
           <p className="mt-1 max-w-2xl text-sm text-primary/60">
-            Every class teacher gets a dashboard at{" "}
-            <span className="font-mono text-xs">/teacher/login</span> to compile CA1, CA2 and
+            Every class teacher signs in at{" "}
+            <span className="font-mono text-xs">/admin/login</span> to compile CA1, CA2 and
             exam scores and publish results for the classes assigned to them.
           </p>
         </div>

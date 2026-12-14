@@ -38,9 +38,6 @@ export default async function StudentLoginPage() {
           <Link href="/parent/login" className="font-semibold hover:text-primary hover:underline">
             Parent sign in
           </Link>
-          <Link href="/teacher/login" className="font-semibold hover:text-primary hover:underline">
-            Teacher sign in
-          </Link>
           <Link href="/portals" className="font-semibold hover:text-primary hover:underline">
             All portals
           </Link>

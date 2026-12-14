@@ -119,7 +119,6 @@ export type Portals = {
     ss3: string;
   };
   externalProgrammes: string;
-  studentPortal: string;
   parentPortal: string;
   cooperativeLogin: string;
 };
@@ -145,7 +144,6 @@ export const portals: Portals = {
     ss3: "",
   },
   externalProgrammes: "",
-  studentPortal: "",
   parentPortal: "",
   cooperativeLogin: "",
 };

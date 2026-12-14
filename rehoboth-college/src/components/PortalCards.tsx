@@ -61,16 +61,6 @@ export function PortalCards({ settings }: { settings: Settings }) {
         href: url,
         external: true,
       })),
-    ...(p.studentPortal
-      ? [
-          {
-            title: "Student Portal",
-            description: "Log in to your student portal.",
-            href: p.studentPortal,
-            external: true,
-          } satisfies Card,
-        ]
-      : []),
     ...(p.parentPortal
       ? [
           {

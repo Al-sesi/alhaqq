@@ -71,7 +71,6 @@ export function SettingsForm({ settings }: { settings: Settings }) {
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Online payment page"><input name="portal_payment" className="input" defaultValue={p.payment} /></Field>
           <Field label="External programmes site"><input name="portal_external" className="input" defaultValue={p.externalProgrammes} /></Field>
-          <Field label="Student portal"><input name="portal_student" className="input" defaultValue={p.studentPortal} /></Field>
           <Field label="Parent portal"><input name="portal_parent" className="input" defaultValue={p.parentPortal} /></Field>
           <Field label="Cooperative member login"><input name="portal_cooperative" className="input" defaultValue={p.cooperativeLogin} /></Field>
         </div>

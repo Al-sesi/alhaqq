@@ -81,8 +81,7 @@ export function CreateTeacherForm({
         <div>
           <h2 className="font-heading text-lg font-bold text-primary">New class teacher</h2>
           <p className="mt-1 text-xs text-primary/50">
-            Teachers sign in at /admin/login or /teacher/login and only see the classes
-            assigned here.
+            Teachers sign in at /admin/login and only see the classes assigned here.
           </p>
         </div>
         <button
