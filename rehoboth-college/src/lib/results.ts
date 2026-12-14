@@ -1,6 +1,9 @@
 /** Shared academic helpers: classes, terms, sessions, grading and score formatting. */
 
 export const CLASS_LEVELS = [
+  "Creche",
+  "Kindergarten 1",
+  "Kindergarten 2",
   "Nursery 1",
   "Nursery 2",
   "Basic 1",

@@ -13,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 const classLevels = [
+  { level: "Creche", key: "creche" },
+  { level: "Kindergarten 1", key: "kindergarten1" },
+  { level: "Kindergarten 2", key: "kindergarten2" },
   { level: "Nursery 1", key: "nursery1" },
   { level: "Nursery 2", key: "nursery2" },
   { level: "Basic 1", key: "basic1" },

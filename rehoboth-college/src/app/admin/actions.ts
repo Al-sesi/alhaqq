@@ -218,6 +218,9 @@ export async function saveSettings(formData: FormData): Promise<ActionState> {
       {
         payment: str(formData, "portal_payment", 300),
         classSites: {
+          creche: str(formData, "portal_creche", 300),
+          kindergarten1: str(formData, "portal_kindergarten1", 300),
+          kindergarten2: str(formData, "portal_kindergarten2", 300),
           nursery1: str(formData, "portal_nursery1", 300),
           nursery2: str(formData, "portal_nursery2", 300),
           basic1: str(formData, "portal_basic1", 300),

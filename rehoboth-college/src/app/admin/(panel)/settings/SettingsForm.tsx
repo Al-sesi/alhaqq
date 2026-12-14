@@ -77,6 +77,9 @@ export function SettingsForm({ settings }: { settings: Settings }) {
         </div>
         <p className="mb-2 mt-6 text-sm font-bold text-primary">Class sites</p>
         <div className="grid gap-4 sm:grid-cols-3">
+          <Field label="Creche"><input name="portal_creche" className="input" defaultValue={p.classSites.creche} /></Field>
+          <Field label="Kindergarten 1"><input name="portal_kindergarten1" className="input" defaultValue={p.classSites.kindergarten1} /></Field>
+          <Field label="Kindergarten 2"><input name="portal_kindergarten2" className="input" defaultValue={p.classSites.kindergarten2} /></Field>
           <Field label="Nursery 1"><input name="portal_nursery1" className="input" defaultValue={p.classSites.nursery1} /></Field>
           <Field label="Nursery 2"><input name="portal_nursery2" className="input" defaultValue={p.classSites.nursery2} /></Field>
           <Field label="Basic 1"><input name="portal_basic1" className="input" defaultValue={p.classSites.basic1} /></Field>

@@ -36,6 +36,9 @@ export function PortalCards({ settings }: { settings: Settings }) {
       : []),
     ...(
       [
+        ["Creche", p.classSites.creche],
+        ["Kindergarten 1", p.classSites.kindergarten1],
+        ["Kindergarten 2", p.classSites.kindergarten2],
         ["Nursery 1", p.classSites.nursery1],
         ["Nursery 2", p.classSites.nursery2],
         ["Basic 1", p.classSites.basic1],

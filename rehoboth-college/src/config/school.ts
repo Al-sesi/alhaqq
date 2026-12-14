@@ -101,6 +101,9 @@ export const school: School = {
 export type Portals = {
   payment: string;
   classSites: {
+    creche: string;
+    kindergarten1: string;
+    kindergarten2: string;
     nursery1: string;
     nursery2: string;
     basic1: string;
@@ -124,6 +127,9 @@ export type Portals = {
 export const portals: Portals = {
   payment: "",
   classSites: {
+    creche: "",
+    kindergarten1: "",
+    kindergarten2: "",
     nursery1: "",
     nursery2: "",
     basic1: "",

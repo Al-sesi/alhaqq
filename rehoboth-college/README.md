@@ -254,9 +254,9 @@ server verifies the path before attaching it to the student record.
 
 ### Setting up a class and its results
 
-Classes run from **Nursery 1–2** through **Basic 1–5**, **JSS 1–3** and
-**SS 1–3**. The same list powers admissions, student records, teacher class
-assignments, results and class-site links.
+Classes run from **Creche**, **Kindergarten 1–2** and **Nursery 1–2** through
+**Basic 1–5**, **JSS 1–3** and **SS 1–3**. The same list powers admissions,
+student records, teacher class assignments, results and class-site links.
 
 1. **Add students** — Admin → Students. Name and class are required; leave the
    admission number blank and the system assigns the next unique one

@@ -156,6 +156,7 @@ as $$
 declare
   cur public.academic_sessions%rowtype;
   levels text[] := array[
+    'Creche', 'Kindergarten 1', 'Kindergarten 2',
     'Nursery 1', 'Nursery 2',
     'Basic 1', 'Basic 2', 'Basic 3', 'Basic 4', 'Basic 5',
     'JSS 1', 'JSS 2', 'JSS 3',
