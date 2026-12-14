@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream font-body text-primary antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+  /* Respect users who prefer reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary-dark;
+  }
+  .btn-secondary {
+    @apply btn bg-secondary text-primary hover:bg-secondary-dark hover:text-white;
+  }
+  .btn-outline {
+    @apply btn border-2 border-primary/30 text-primary hover:border-primary;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-6 shadow-sm ring-1 ring-primary/10;
+  }
+  .input {
+    @apply w-full rounded-lg border border-primary/20 bg-white px-4 py-3 text-sm text-primary placeholder:text-primary/40 focus:border-accent focus:outline-none;
+  }
+  .label {
+    @apply mb-1 block text-sm font-semibold text-primary;
+  }
+  .prose-school p {
+    @apply mb-4 leading-relaxed text-primary/80;
+  }
+  .prose-school h2 {
+    @apply mb-3 mt-8 text-2xl font-bold text-primary;
+  }
+  .prose-school h3 {
+    @apply mb-2 mt-6 text-xl font-bold text-primary;
+  }
+  .prose-school ul {
+    @apply mb-4 list-disc space-y-1 pl-6 text-primary/80;
+  }
+  .prose-school ol {
+    @apply mb-4 list-decimal space-y-1 pl-6 text-primary/80;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Printing: report sheets and ID cards are the only things on the page.
+   Site chrome and portal navigation carry Tailwind's print:hidden class.
+   -------------------------------------------------------------------------- */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-sheet,
+  .print-card {
+    box-shadow: none !important;
+    outline: none !important;
+  }
+  .print-card {
+    break-inside: avoid;
+  }
+  /* Keep table rows from splitting across pages. */
+  .print-sheet table tr {
+    break-inside: avoid;
+  }
+}

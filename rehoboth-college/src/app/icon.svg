@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="School emblem">
+  <path d="M32 3 56 11v18c0 14-10 24-24 32C18 53 8 43 8 29V11L32 3Z" fill="#6e1a3d"/>
+  <circle cx="32" cy="21" r="6" fill="#f7c8d6"/>
+  <path d="M17 31c5-2 10-2 15 1 5-3 10-3 15-1v16c-5-2-10-2-15 1-5-3-10-3-15-1V31Z" fill="#fdf7f9"/>
+  <path d="M32 32v16" stroke="#6e1a3d" stroke-width="2"/>
+  <path d="M21 36h7M21 40h7M36 36h7M36 40h7" stroke="#b23a66" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
